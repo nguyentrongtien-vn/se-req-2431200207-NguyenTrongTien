@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:45:45.172Z",
+  "savedAt": "2026-11-28T06:48:51.029Z",
   "groups": [
     {
       "id": "d930b441-a2d7-4507-84a8-4ff826469e0f",
@@ -20,8 +20,18 @@
   "tickets": [
     {
       "id": "70529f8d-72e0-45f9-a0f2-1a07cc39391a",
-      "title": "US001 (Student)",
+      "title": "US001 (Student - Email Verification)",
       "description": "Story: As a Student, I want to register and verify my account using my .edu email address, so that I only buy and sell with trusted campus peers.\n\nAcceptance Criteria:\n\n- Registration succeeds when a valid .edu email is entered and verified via OTP/link.\n\n- Registration is rejected with an error message for non-.edu domains (e.g., @gmail.com).",
+      "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "ff0e86a4-7505-4d75-97ba-82fff249f12e",
+      "title": "US002 (Student – Barcode ISBN Scanning)",
+      "description": "User Story: As a Student, I want to scan a textbook's barcode with my phone camera, so that its ISBN and title are filled in automatically without manual typing.\n\nAcceptance Criteria:\n\n- Scanning a valid ISBN barcode populates the Title, Author, and ISBN fields automatically.\n\n- If the barcode is unreadable or not found, the user is prompted to enter details manually.",
       "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
       "status": "todo",
       "type": "User Story",

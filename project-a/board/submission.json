@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:27:06.713Z",
+  "savedAt": "2026-11-28T06:28:46.876Z",
   "groups": [
     {
       "id": "d930b441-a2d7-4507-84a8-4ff826469e0f",
@@ -22,6 +22,16 @@
       "id": "c645d40c-112e-42b8-b8da-30bde33119bb",
       "title": "US001 (Student – Prerequisite Validation)",
       "description": "User Story: As a Student, I want the system to automatically block me from adding courses whose prerequisites I have not completed, so that I stay on track to graduate on time.\n\nAcceptance Criteria:\n\n- System checks the student's completed courses before adding Course B.\n\n- Adding Course B fails with an error message if prerequisite Course A is missing.\n\n- Adding Course B succeeds if prerequisite Course A is completed.",
+      "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "4755312d-7417-417e-82ac-59634a8b9d15",
+      "title": "US002 (Student – Drag-and-Drop Calendar)",
+      "description": "User Story: As a Student, I want to drag and drop courses onto a visual calendar, so that I can easily check for schedule conflicts.\n\nAcceptance Criteria:\n\n- Dragging a course onto an open calendar slot places it on the schedule.\n\n- Dropping a course onto an overlapping time slot triggers a conflict warning and rejects the drop.",
       "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
       "status": "todo",
       "type": "User Story",

@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:32:58.926Z",
+  "savedAt": "2026-11-28T06:34:30.504Z",
   "groups": [
     {
       "id": "d930b441-a2d7-4507-84a8-4ff826469e0f",
@@ -52,6 +52,16 @@
       "id": "e2080fc5-9d33-4103-b88c-8673972702ea",
       "title": "US004 (Student – 4-Year Planning vs. Live Registration)",
       "description": "User Story: As a Student, I want to plan my courses 4 years ahead without seat-capacity restrictions while having full classes blocked during current registration, so that I can map out my degree long-term.\n\nAcceptance Criteria:\n\n- In 4-Year Planning mode, students can add future courses regardless of seat availability.\n\n- In Current Registration mode, attempting to add a full class from the live Registrar database is blocked.",
+      "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "002c3cb5-bdaf-4467-9dfc-f2e795283323",
+      "title": "US005 (Academic Advisor – Manual Prerequisite Override)",
+      "description": "User Story: As an Academic Advisor, I want to manually override prerequisite blocks for students with special permission, so that authorized exceptions can enroll without delay.\n\nAcceptance Criteria:\n\n- Advisor can select a student and override a specific prerequisite block with a mandatory reason note.\n\n- Overridden course becomes addable for that student.\n\n- System automatically records an audit log with Advisor ID, Student ID, Course ID, and timestamp.",
       "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
       "status": "todo",
       "type": "User Story",

@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:49:15.911Z",
+  "savedAt": "2026-11-28T06:49:59.749Z",
   "groups": [
     {
       "id": "d930b441-a2d7-4507-84a8-4ff826469e0f",
@@ -42,6 +42,16 @@
       "id": "b85235a2-20f2-4bb7-bff6-d7d045641b7f",
       "title": "US003 (Student – Auction Listing)",
       "description": "User Story: As a Student, I want to list items in an auction format with a starting price and end time, so that I can sell high-demand items to the highest bidder.\n\nAcceptance Criteria:\n\n- Seller can choose between \"Fixed Price\" and \"Auction\" when creating a listing.\n\n- Buyers can place bids strictly higher than the current highest bid before the auction timer expires.",
+      "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "04c00516-d6f4-4cbf-a636-4d3d04b6a19f",
+      "title": "US004 (Student – Safe Exchange Zone Selection)",
+      "description": "User Story: As a Student, I want to select a campus Safe Exchange Zone before chatting with a buyer or seller, so that our physical handoff is secure.\n\nAcceptance Criteria:\n\n- Chat input box remains disabled until a Safe Exchange Zone is selected from the approved dropdown list.\n\n- Once a zone is selected, the chat unlocks and displays the chosen location to both users.",
       "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
       "status": "todo",
       "type": "User Story",

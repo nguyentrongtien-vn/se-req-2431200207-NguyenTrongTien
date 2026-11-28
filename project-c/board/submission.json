@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T06:55:45.856Z",
+  "groups": [
+    {
+      "id": "d930b441-a2d7-4507-84a8-4ff826469e0f",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "ce03e9b9-6d23-4a55-82cf-d5ee5353b1d0",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "Requirement: \"We need to reduce the queue.\" (Cafeteria Manager)\nWhy it is vague: \"Reduce the queue\" lacks a measurable target metric or KPI (e.g., reducing average wait time from 20 minutes to under 5 minutes, or limiting physical queue length to 10 people), making it impossible to objectively verify success.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}

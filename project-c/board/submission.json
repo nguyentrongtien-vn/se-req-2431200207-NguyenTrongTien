@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:59:32.492Z",
+  "savedAt": "2026-11-28T07:00:20.852Z",
   "groups": [
     {
       "id": "d930b441-a2d7-4507-84a8-4ff826469e0f",
@@ -22,6 +22,16 @@
       "id": "ffef2045-b03b-4f12-9dc1-3e5b8a39caec",
       "title": "US001 (Student – Mobile Pre-Ordering)",
       "description": "User Story: As a Student, I want to order cafeteria food on my phone while walking from class, so that I can skip the 20-minute physical line.\n\nAcceptance Criteria:\n\n- Student can browse the menu, add items to cart, and submit an order via mobile.\n\n- Submitted orders appear immediately on the Kitchen Display System with an estimated pickup time.",
+      "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "20393e3b-026c-4e8d-b438-29594fc48214",
+      "title": "US002 (Student – Strict Allergen Filtering)",
+      "description": "User Story: As a Student with a nut allergy, I want to filter the menu by allergens like \"No Peanuts\" so that items containing peanuts are completely hidden from my screen.\n\nAcceptance Criteria:\n\n- Checking \"No Peanuts\" completely removes all peanut-containing items (e.g., peanut butter cookies) from the visible menu.\n\n- Unchecking the filter restores the full menu immediately.",
       "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
       "status": "todo",
       "type": "User Story",

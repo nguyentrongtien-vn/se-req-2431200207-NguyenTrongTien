@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:11:50.037Z",
+  "savedAt": "2026-11-28T06:14:41.234Z",
   "groups": [
     {
       "id": "d930b441-a2d7-4507-84a8-4ff826469e0f",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "Requirement: \"The course catalog is ugly.\"\nWhy it is vague: \"Ugly\" is subjective and lacks measurable UI/UX criteria (e.g., layout, search filters, responsiveness), making it impossible to verify when the design is complete.",
-    "ambiguity2": "",
+    "ambiguity2": "Requirement: \"...override the system manually if a student has special permission.\"\nWhy it is vague: \"Special permission\" lacks clear business rules—it does not define valid criteria (e.g., instructor signature, GPA threshold), required proof, or which advisor roles are authorized to override.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",

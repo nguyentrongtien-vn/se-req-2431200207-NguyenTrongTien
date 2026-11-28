@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:21:28.965Z",
+  "savedAt": "2026-11-28T06:27:06.713Z",
   "groups": [
     {
       "id": "d930b441-a2d7-4507-84a8-4ff826469e0f",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "c645d40c-112e-42b8-b8da-30bde33119bb",
+      "title": "US001 (Student – Prerequisite Validation)",
+      "description": "User Story: As a Student, I want the system to automatically block me from adding courses whose prerequisites I have not completed, so that I stay on track to graduate on time.\n\nAcceptance Criteria:\n\n- System checks the student's completed courses before adding Course B.\n\n- Adding Course B fails with an error message if prerequisite Course A is missing.\n\n- Adding Course B succeeds if prerequisite Course A is completed.",
+      "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "Requirement: \"The course catalog is ugly.\"\nWhy it is vague: \"Ugly\" is subjective and lacks measurable UI/UX criteria (e.g., layout, search filters, responsiveness), making it impossible to verify when the design is complete.",
     "ambiguity2": "Requirement: \"...override the system manually if a student has special permission.\"\nWhy it is vague: \"Special permission\" lacks clear business rules—it does not define valid criteria (e.g., instructor signature, GPA threshold), required proof, or which advisor roles are authorized to override.",

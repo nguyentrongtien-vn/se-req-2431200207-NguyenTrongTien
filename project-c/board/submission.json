@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:56:49.176Z",
+  "savedAt": "2026-11-28T06:57:29.844Z",
   "groups": [
     {
       "id": "d930b441-a2d7-4507-84a8-4ff826469e0f",
@@ -22,8 +22,8 @@
     "ambiguity1": "Requirement: \"We need to reduce the queue.\" (Cafeteria Manager)\nWhy it is vague: \"Reduce the queue\" lacks a measurable target metric or KPI (e.g., reducing average wait time from 20 minutes to under 5 minutes, or limiting physical queue length to 10 people), making it impossible to objectively verify success.",
     "ambiguity2": "Requirement: \"...offering them a discount on the daily special.\" (Marketing Dept)\nWhy it is vague: \"A discount on the daily special\" lacks specific business parameters, including the discount value (percentage vs. fixed amount), eligibility rules, redemption limits per student, and expiration window.",
     "conflictSolution": "Conflict: The Marketing Department wants to send promotional push notifications at 11:30 AM (peak lunch rush) to drive more orders, whereas the Cafeteria Manager needs to reduce 20-minute queues and prevent kitchen bottlenecks during the chaotic lunch rush.\nSolution: Restrict promotional discount notifications to off-peak hours (e.g., 10:30 AM for early lunch or after 1:15 PM for late lunch) to balance kitchen demand and smooth out order volume.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "NFR 1 (Availability): The Kitchen Display System (KDS) must operate offline without crashing for at least 10 minutes during Wi-Fi outages and automatically sync queued data upon reconnection.",
+    "nfr2": "NFR 2 (Performance): Inventory updates (such as marking an item \"Sold Out\") must propagate from the kitchen display to all student mobile menus within 2 seconds.",
+    "nfr3": "NFR 3 (Safety / Usability): Allergen filtering must completely hide matching items from the UI so students with severe allergies are never exposed to unsafe menu options."
   }
 }

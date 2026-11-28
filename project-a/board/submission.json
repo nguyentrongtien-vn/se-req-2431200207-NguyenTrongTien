@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:19:48.499Z",
+  "savedAt": "2026-11-28T06:21:28.965Z",
   "groups": [
     {
       "id": "d930b441-a2d7-4507-84a8-4ff826469e0f",
@@ -22,8 +22,8 @@
     "ambiguity1": "Requirement: \"The course catalog is ugly.\"\nWhy it is vague: \"Ugly\" is subjective and lacks measurable UI/UX criteria (e.g., layout, search filters, responsiveness), making it impossible to verify when the design is complete.",
     "ambiguity2": "Requirement: \"...override the system manually if a student has special permission.\"\nWhy it is vague: \"Special permission\" lacks clear business rules—it does not define valid criteria (e.g., instructor signature, GPA threshold), required proof, or which advisor roles are authorized to override.",
     "conflictSolution": "Conflict: Registrar blocks adding full classes via the live database, while the Advising Head wants students to plan 4 years ahead when class capacities are unknown.\nProposed Solution: Split into two modes: 4-Year Planning Mode (ignores seat limits for future semesters) and Current Registration Mode (enforces real-time seat limits from the Registrar database).",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "NFR 1 (Security): Students cannot view another student's schedule.",
+    "nfr2": "NFR 2 (Auditability): System logs every manual prerequisite override by an advisor (who, when, for whom).",
+    "nfr3": "NFR 3 (Usability): Calendar supports drag-and-drop scheduling with instant 8:00 AM class warnings."
   }
 }

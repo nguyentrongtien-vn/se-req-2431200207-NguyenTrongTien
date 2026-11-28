@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:49:59.749Z",
+  "savedAt": "2026-11-28T06:50:51.498Z",
   "groups": [
     {
       "id": "d930b441-a2d7-4507-84a8-4ff826469e0f",
@@ -52,6 +52,16 @@
       "id": "04c00516-d6f4-4cbf-a636-4d3d04b6a19f",
       "title": "US004 (Student – Safe Exchange Zone Selection)",
       "description": "User Story: As a Student, I want to select a campus Safe Exchange Zone before chatting with a buyer or seller, so that our physical handoff is secure.\n\nAcceptance Criteria:\n\n- Chat input box remains disabled until a Safe Exchange Zone is selected from the approved dropdown list.\n\n- Once a zone is selected, the chat unlocks and displays the chosen location to both users.",
+      "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "c7d39836-6e13-4773-a875-bc34441fcee2",
+      "title": "US005 (Campus Police / Staff – Manage Safe Exchange Zones)",
+      "description": "User Story: As a Campus Police Administrator, I want to add, edit, or deactivate approved Safe Exchange Zones on campus, so that students only meet in monitored, safe areas.\n\nAcceptance Criteria:\n\n- Admin can add a new Safe Exchange Zone with name, location description, and operating hours.\n\n- Deactivated zones immediately disappear from the student selection list for new chats.",
       "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
       "status": "todo",
       "type": "User Story",

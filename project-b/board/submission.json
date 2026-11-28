@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:43:55.597Z",
+  "savedAt": "2026-11-28T06:45:45.172Z",
   "groups": [
     {
       "id": "d930b441-a2d7-4507-84a8-4ff826469e0f",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "70529f8d-72e0-45f9-a0f2-1a07cc39391a",
+      "title": "US001 (Student)",
+      "description": "Story: As a Student, I want to register and verify my account using my .edu email address, so that I only buy and sell with trusted campus peers.\n\nAcceptance Criteria:\n\n- Registration succeeds when a valid .edu email is entered and verified via OTP/link.\n\n- Registration is rejected with an error message for non-.edu domains (e.g., @gmail.com).",
+      "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "Requirement: \"We want the app to suggest 'Safe Exchange Zones' (like the library lobby) for all physical meetups.\"\nWhy it is vague: \"Safe Exchange Zones\" lacks a bounded list of approved campus locations, GPS coordinates/geofencing boundaries, and operating hours, making strict validation impossible to implement.",
     "ambiguity2": "Requirement: \"Also, I want to be able to auction items, not just set a fixed price.\"\nWhy it is vague: \"Auction items\" lacks essential business rules, including auction duration limits, minimum bid increments, anti-sniping extensions, and policies for non-paying winners.",

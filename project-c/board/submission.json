@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:57:29.844Z",
+  "savedAt": "2026-11-28T06:59:32.492Z",
   "groups": [
     {
       "id": "d930b441-a2d7-4507-84a8-4ff826469e0f",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "ffef2045-b03b-4f12-9dc1-3e5b8a39caec",
+      "title": "US001 (Student – Mobile Pre-Ordering)",
+      "description": "User Story: As a Student, I want to order cafeteria food on my phone while walking from class, so that I can skip the 20-minute physical line.\n\nAcceptance Criteria:\n\n- Student can browse the menu, add items to cart, and submit an order via mobile.\n\n- Submitted orders appear immediately on the Kitchen Display System with an estimated pickup time.",
+      "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "Requirement: \"We need to reduce the queue.\" (Cafeteria Manager)\nWhy it is vague: \"Reduce the queue\" lacks a measurable target metric or KPI (e.g., reducing average wait time from 20 minutes to under 5 minutes, or limiting physical queue length to 10 people), making it impossible to objectively verify success.",
     "ambiguity2": "Requirement: \"...offering them a discount on the daily special.\" (Marketing Dept)\nWhy it is vague: \"A discount on the daily special\" lacks specific business parameters, including the discount value (percentage vs. fixed amount), eligibility rules, redemption limits per student, and expiration window.",

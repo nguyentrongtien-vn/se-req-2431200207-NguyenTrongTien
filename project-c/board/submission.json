@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:01:42.289Z",
+  "savedAt": "2026-11-28T07:02:17.596Z",
   "groups": [
     {
       "id": "d930b441-a2d7-4507-84a8-4ff826469e0f",
@@ -52,6 +52,16 @@
       "id": "d4cac098-25b7-44a8-8c28-9d9d0e8644e0",
       "title": "US004 (Chef / Kitchen Staff – Instant Sold-Out Toggle)",
       "description": "User Story: As a Cafeteria Chef, I want to mark menu items as \"Sold Out\" with a single tap, so that students cannot order out-of-stock dishes.\n\nAcceptance Criteria:\n\n- Tapping \"Mark Sold Out\" on the Kitchen Display updates the item status to unavailable on student apps within 2 seconds.\n\n- Students are prevented from adding or checking out any item marked as \"Sold Out\".",
+      "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "3417eff5-d7b9-407d-a468-b6e97c06c7d5",
+      "title": "US005 (Kitchen Staff / Cafeteria Manager – Offline KDS Mode)",
+      "description": "User Story: As a Cafeteria Manager, I want the Kitchen Display System to continue operating offline for at least 10 minutes during Wi-Fi drops, so that kitchen operations do not crash during lunch rush.\n\nAcceptance Criteria:\n\n- Disconnecting Wi-Fi keeps active orders visible and interactive on the kitchen screen for at least 10 minutes without crashing.\n\n- Status changes made offline automatically sync to the central server once internet connectivity returns.",
       "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
       "status": "todo",
       "type": "User Story",

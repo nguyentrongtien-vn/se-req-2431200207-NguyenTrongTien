@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:50:51.498Z",
+  "savedAt": "2026-11-28T06:51:13.848Z",
   "groups": [
     {
       "id": "d930b441-a2d7-4507-84a8-4ff826469e0f",
@@ -65,6 +65,36 @@
       "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
       "status": "todo",
       "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "20a79065-831c-4475-be97-ed977591e914",
+      "title": "NFR Epic 1: NFR 1 (Security): Account registration and access must be strictly res",
+      "description": "NFR 1 (Security): Account registration and access must be strictly restricted to users verified via a valid",
+      "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "08619252-fcf4-441f-bf6f-f47b5abf35a8",
+      "title": "NFR Epic 2: NFR 2 (Safety): Messaging must enforce physical meetup safety by block",
+      "description": "NFR 2 (Safety): Messaging must enforce physical meetup safety by blocking chat until both parties select an approved Safe Exchange Zone.",
+      "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "f308ca30-d652-4c05-987e-cd0eabc3d2cb",
+      "title": "NFR Epic 3: NFR 3 (Usability): Mobile listing creation must support camera-based I",
+      "description": "NFR 3 (Usability): Mobile listing creation must support camera-based ISBN barcode scanning to auto-populate textbook details within 3 seconds.",
+      "groupId": "fbee0c7f-4ec7-436c-82e8-2e15ce4d9474",
+      "status": "todo",
+      "type": "Epic",
       "priority": "Medium",
       "owner": ""
     }

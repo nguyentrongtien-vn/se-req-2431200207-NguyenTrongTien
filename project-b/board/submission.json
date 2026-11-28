@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:43:08.571Z",
+  "savedAt": "2026-11-28T06:43:55.597Z",
   "groups": [
     {
       "id": "d930b441-a2d7-4507-84a8-4ff826469e0f",
@@ -22,8 +22,8 @@
     "ambiguity1": "Requirement: \"We want the app to suggest 'Safe Exchange Zones' (like the library lobby) for all physical meetups.\"\nWhy it is vague: \"Safe Exchange Zones\" lacks a bounded list of approved campus locations, GPS coordinates/geofencing boundaries, and operating hours, making strict validation impossible to implement.",
     "ambiguity2": "Requirement: \"Also, I want to be able to auction items, not just set a fixed price.\"\nWhy it is vague: \"Auction items\" lacks essential business rules, including auction duration limits, minimum bid increments, anti-sniping extensions, and policies for non-paying winners.",
     "conflictSolution": "Conflict: The Student Union President wants a 2% transaction fee on sales to fund clubs, whereas the University Legal Team prohibits the app and university from handling or processing any money.\nProposed Solution: Keep peer-to-peer payments strictly off-platform (via cash or Venmo) so the university never handles funds, while generating club revenue via optional flat-rate featured listing fees or club sponsorships processed by a third-party gateway.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "NFR 1 (Security): Account registration and access must be strictly restricted to users verified via a valid",
+    "nfr2": "NFR 2 (Safety): Messaging must enforce physical meetup safety by blocking chat until both parties select an approved Safe Exchange Zone.",
+    "nfr3": "NFR 3 (Usability): Mobile listing creation must support camera-based ISBN barcode scanning to auto-populate textbook details within 3 seconds."
   }
 }
